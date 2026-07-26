@@ -2,7 +2,7 @@
 #prompt user with a number, a function, and another one and sput out the answer
 while True:
     try:
-        num1 = int(input("Enter Number One: "))
+        num1 = float(input("Enter Number One: "))
         break
     except ValueError:
         print("I needed a number not a different character")
@@ -28,6 +28,9 @@ match functionr:
         mode = 'exponentation'
     case 6:
         mode = 'squareRoot'
+    case _:
+        print("invalid option")
+        exit()
 if (mode != 'squareRoot'):
     while True:
         try:
@@ -54,7 +57,7 @@ def calc(num1, num2, mode):
             else:
                 print(num1/num2)
         case 'exponentation':
-            print(num1^num2)
+            print(num1**num2)
         case 'squareRoot':
             print(num1**(1/2))
 calc(num1, num2, mode)
